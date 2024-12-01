@@ -7,4 +7,4 @@ Getting started with Technical Writing
 
 ### Heading 3
 
-Welcome to the tw-getting-started wiki!
+Need help? Contact: [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
