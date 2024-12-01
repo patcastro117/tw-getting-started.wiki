@@ -16,5 +16,9 @@ Getting started with Technical Writing
 
 Need help? Contact: [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
-
+<div align="left">
+     <a href="https://www.youtube.com/watch?v=5Cd5-S4zUBk">
+          <img src="https://img.youtube.com/vi/5Cd5-S4zUBk/0.jpg" style="width:100%;">
+     </a>
+</div>
 
