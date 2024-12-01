@@ -10,3 +10,9 @@ Getting started with Technical Writing
 ### Heading 3
 
 Need help? Contact: [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+
+
+
+#Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My Topic Subtitle](#Heading-2)
