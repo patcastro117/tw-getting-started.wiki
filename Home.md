@@ -1,3 +1,8 @@
+#Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My Topic Subtitle](#Heading-2)
+
+
 # Heading 1
 Getting started with Technical Writing
 
@@ -13,6 +18,3 @@ Need help? Contact: [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.c
 
 
 
-#Table of Contents
-1. [My Topic Title](#Heading-1)
-2. [My Topic Subtitle](#Heading-2)
